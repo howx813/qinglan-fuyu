@@ -1,0 +1,25 @@
+{
+  "name": "qinglan-fuyu",
+  "version": "0.1.0",
+  "private": true,
+  "description": "《青岚浮屿》——云海浮岛滑翔 3D 主角冒险游戏（90 秒垂直切片）",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "assets:blender": "blender -b -P scripts/blender/build_assets.py"
+  },
+  "dependencies": {
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.65.2",
+    "@types/node": "^26.6.11",
+    "@types/three": "^0.187.0",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.1",
+    "vitest": "^5.1.2"
+  }
+}
